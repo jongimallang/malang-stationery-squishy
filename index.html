@@ -342,7 +342,7 @@
     opacity:0;transform:translate(-50%,8px);pointer-events:none;
     transition:opacity .18s,transform .18s;max-width:calc(100% - 12px)}
   .selBar.on{opacity:1;transform:translate(-50%,0);pointer-events:auto}
-  .selBar.top{bottom:auto;top:7px}
+  .selBar.up{bottom:auto;top:44px}
   .selName{font-family:Jua,sans-serif;font-size:10px;color:#C23A66;max-width:58px;
     overflow:hidden;text-overflow:ellipsis;white-space:nowrap;padding-left:2px}
   .selPct{font-size:9.5px;color:#8E7A85;min-width:27px;text-align:center;font-variant-numeric:tabular-nums}
@@ -1666,7 +1666,7 @@ function renderSel(){
   el.selFlip.style.display = (isBag(it.pid) || it.at) ? "none" : "";
   el.selRot.style.display  = (isBag(it.pid) || it.at) ? "none" : "";
   el.selOut.style.display  = (isBag(it.pid) || it.slot==="basket") ? "" : "none";
-  el.selBar.classList.toggle("top", boxOf(it).cy > 620);
+  el.selBar.classList.toggle("up", boxOf(it).cy > 620);
   el.selBar.classList.add("on");
   el.selBar.setAttribute("aria-hidden","false");
 }
